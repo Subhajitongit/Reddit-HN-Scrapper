@@ -1,0 +1,1271 @@
+[
+  {
+    "title": "r/SaaS on Reddit: Built a highly customisable OCR-as-a-Service API - Here's what we learned",
+    "url": "https://www.reddit.com/r/SaaS/comments/1hk0vcg/built_a_highly_customisable_ocrasaservice_api/",
+    "snippet": "Mistral\u2019s New OCR API is a Game Changer for AI-Ready Documents! r/artificial \u2022 \u00b7 upvotes \u00b7 \u00b7 comments \u00b7 Any OCR tool recommendations? <strong>Google Cloud Vision AI</strong>? Amazon Textract? r/webdev \u2022 \u00b7 comments \u00b7 Building a Cost Control Layer ...",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 6,
+      "priority_score": 78,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Hey! Congrats on building your OCR service!\n\nFor OCR recommendations, you've already got the big players covered with Google Cloud Vision AI and Amazon Textract. Both are solid choices.\n\nDisclosure: I work at JigsawStack. We offer vOCR, which is part of our unified AI API. It's vision + OCR, specifically trained for messy real-world documents like receipts and IDs. A key difference is we offer 20+ AI APIs (web scraping, translation, etc.) under one integration, which can simplify your stack if you need more than just OCR.\n\nPricing starts free (1M tokens/month). Happy to answer any questions about JigsawStack or OCR in general!\n",
+    "processed_at": "2026-01-18T13:10:05.673888"
+  },
+  {
+    "title": "r/softwaredevelopment on Reddit: Better Alternative to AWS Textract?",
+    "url": "https://www.reddit.com/r/softwaredevelopment/comments/12hw4l3/better_alternative_to_aws_textract/",
+    "snippet": "I found this: https://ricciuti-federico.medium.com/how-to-compare-ocr-tools-tesseract-ocr-vs-amazon-textract-vs-azure-ocr-vs-google-ocr-ba3043b507c1 ... Mindee is the strongest alternative I&#x27;ve found so far, seems new but really easy to use API &amp; great UX https://mindee.com/ ... Easy to use until you try to modify what you&#x27;ve created. It&#x27;s easier that AWS Textract but they need to improve the usability of their web app.",
+    "platform": "reddit",
+    "source_query": "AWS Textract alternative OCR",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 5,
+      "priority_score": 75,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Hey! Yeah, Textract can be a beast. That article's a good starting point.\n\nBesides Mindee, which you mentioned, you could also check out Google Cloud Vision API. It's pretty robust, but can also get pricey depending on usage.\n\nDisclosure: I work at JigsawStack. We offer a vOCR API that's part of a larger platform with 20+ AI tools (like web scraping, translation, etc.) under a single API key and token-based pricing. Might be worth a look if you need more than just OCR down the line. We focus on messy, real-world documents.\n\nUltimately, the \"best\" depends on your specific needs (accuracy, volume, budget). Any specific document types you're working with? Happy to help if I can.\n",
+    "processed_at": "2026-01-18T13:10:05.673915"
+  },
+  {
+    "title": "5 Best Web Scraping APIs in 2026 (Fast, Scalable & Easy to Use)",
+    "url": "https://www.scrapingdog.com/blog/best-web-scraping-apis/",
+    "snippet": "ScraperAPI took 22\u201340 seconds; ZenRows failed two sites; ScrapingAnt and ScrapingBee were slower; Scrapingdog leads on speed, reliability, and price. Python benchmark script included; clear docs and 24/7 support for quick integration. When it comes to web scraping, choosing the right Web Scraping API can make all the difference, especially when dealing with dynamic content, anti-bot systems, or large-scale data extraction.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "competitor_complaint",
+      "relevance_score": 8,
+      "priority_score": 73,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Empathize first, don't trash competitor. Offer JigsawStack as alternative if relevant."
+    },
+    "draft_response": "It sounds like you've done some thorough testing! Web scraping APIs definitely have different strengths.\n\nBesides the ones you mentioned, you might also want to check out Apify. They have a broad range of scraping tools and integrations.\n\nDisclosure: I work at JigsawStack. Our AI Web Scraper is designed to be particularly easy to use \u2013 you describe what data you want in natural language, and it handles the rest, without needing CSS selectors. We focus on AI-native approaches to handle messy real-world data.\n\nUltimately, the best choice depends on your specific needs and the types of sites you're targeting. What kind of data are you primarily scraping? Happy to offer more tailored suggestions.\n",
+    "processed_at": "2026-01-18T13:10:05.673918"
+  },
+  {
+    "title": "r/MarketingMentor on Reddit: What are the best web scraping tools of 2024? Any of these any good?",
+    "url": "https://www.reddit.com/r/MarketingMentor/comments/1eg331a/what_are_the_best_web_scraping_tools_of_2024_any/",
+    "snippet": "I&#x27;d choose <strong>Bright Data</strong>. They have a bunch of scraper APIs for all the popular websites like Amazon, LinkedIn, Facebook, Instagram, etc.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 4,
+      "priority_score": 72,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Bright Data is definitely a solid choice for pre-built scrapers! A couple other options to consider are:\n\n*   **Apify:** They're a well-established platform with a good marketplace of actors (scraping tools).\n*   **JigsawStack:** (disclosure: I work there) We offer an AI Web Scraper API where you describe what you want in natural language, instead of using CSS selectors. Plus, we have a unified API with 20+ other AI tools like vOCR and sentiment analysis, so it can be handy if you need more than just scraping.\n\nUltimately, the \"best\" tool depends on your specific needs. Are you looking for ease of use, breadth of pre-built scrapers, or a more comprehensive AI platform? Happy to help if you have more questions!\n",
+    "processed_at": "2026-01-18T13:10:05.673921"
+  },
+  {
+    "title": "r/dotnet on Reddit: OCR Libraries suggestions?",
+    "url": "https://www.reddit.com/r/dotnet/comments/1fi1vq4/ocr_libraries_suggestions/",
+    "snippet": "So decided to switch to <strong>Azure OCR</strong>. ... I highly recommend Azure, I&#x27;ve been working with Tesseract, Amazon Textract and Google cloud&#x27;s Document AI and Azure is by far the best one in terms of accuracy and usability.",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 4,
+      "priority_score": 72,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Hey! Glad you found Azure OCR working well. It's definitely a strong contender.\n\nFor others looking into OCR, here are a couple more options to consider:\n\n*   **Google Cloud Document AI:** As you mentioned, it's another popular choice, especially if you're already heavily invested in the Google ecosystem.\n*   **JigsawStack vOCR:** Disclosure: I work at JigsawStack. Our vOCR is a vision + OCR hybrid, focusing on high accuracy, especially with messy documents like receipts or IDs. A key advantage is our unified API - you get vOCR plus 20+ other AI APIs (web scraping, translation, etc.) under one integration.\n\nUltimately, the \"best\" OCR depends on your specific needs and document types. Any questions about JigsawStack, let me know!\n",
+    "processed_at": "2026-01-18T13:10:05.673923"
+  },
+  {
+    "title": "Open-source alternatives to Apify for web scraping and automation? : r/opensource",
+    "url": "https://www.reddit.com/r/opensource/comments/1fxf960/opensource_alternatives_to_apify_for_web_scraping/",
+    "snippet": "If you&#x27;re still keen on open-source, check out <strong>Crawlee (Apify&#x27;s own open-source library)</strong> for a middle ground - you get the code flexibility with the option to plug into Apify&#x27;s infrastructure when needed.",
+    "platform": "reddit",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 4,
+      "priority_score": 72,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Hey! Good question. Besides Crawlee (which is solid!), a couple other options to consider for open-source web scraping:\n\n*   **Scrapy:** A mature and powerful Python framework. Steeper learning curve, but very flexible.\n*   **JigsawStack AI Web Scraper:** (disclosure: I work at JigsawStack). We offer a unified API for web scraping using natural language, so you don't need to write CSS selectors. We also have 20+ other AI APIs (like vOCR, sentiment analysis, etc.) under the same integration, which might be useful for your project. Free tier available.\n\nUltimately, the best choice depends on your project's complexity and your preferred language. Any questions about JigsawStack, or anything else I can help with?\n",
+    "processed_at": "2026-01-18T13:10:05.673926"
+  },
+  {
+    "title": "r/webscraping on Reddit: Best Web Scraping Tools 2024",
+    "url": "https://www.reddit.com/r/webscraping/comments/1fo08wy/best_web_scraping_tools_2024/",
+    "snippet": "I personally recommend Playwright, but it always depends on the situation. There isn\u2019t a single &quot;best&quot; tool, in my opinion. It&#x27;s all about finding what works best for your specific needs.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 2,
+      "priority_score": 66,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": null,
+    "processed_at": "2026-01-18T13:10:05.673928"
+  },
+  {
+    "title": "3 Scrapingbee Alternatives You Can Try in 2026 | by Darshan Khandelwal | Medium",
+    "url": "https://medium.com/@darshankhandelwal12/3-scrapingbee-alternatives-you-can-try-in-2025-4d8c9ab70014",
+    "snippet": "However, you should also not pay more when there are some good alternatives out there that you can use for a lower price. Recently, we did research on all the best web scraping tools out there, and compared them on 5 parameters, i.e., success rate, average response time, and per-request credit cost &amp; then ranked them. We have also shown the result in the blog here!! ... Brightdata is another big company that you can look out for if you are looking for a Scrapingbee alternative.",
+    "platform": "other",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 4,
+      "priority_score": 66,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": "Hey Darshan, thanks for the write-up! It's always good to see options laid out.\n\nBesides Bright Data, another alternative to Scrapingbee you might consider is JigsawStack (disclosure: I work there). While we're a newer company and our proxy network isn't as large as Bright Data's, our AI Web Scraper lets you describe what you want in natural language, so you don't need to mess with CSS selectors.\n\nA third option, depending on your needs, could be Apify. They have a good marketplace of pre-built actors.\n\nJigsawStack's pricing is token-based, starting with a free tier of 1M tokens/month. One API gives you access to 20+ AI capabilities.\n\nHope this helps! Let me know if you have any questions about JigsawStack's web scraping or other AI APIs.\n",
+    "processed_at": "2026-01-18T13:10:05.673931"
+  },
+  {
+    "title": "Alternatives \u00b7 Apify",
+    "url": "https://apify.com/alternatives",
+    "snippet": "Compare Octoparse&#x27;s no-coding tools with Apify&#x27;s flexible approach. Diffbot claims that it is the easiest way to integrate web data at scale, but how does it compare to Apify? Maybe it&#x27;s time for you to use a more intelligent bot? ScraperAPI provides an API for automated web scraping but no integrated solution for managing data extraction flows in the cloud.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 7,
+      "priority_score": 65,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "draft_response": "It sounds like you're looking for a web scraping solution that balances ease of use with powerful features. Apify is a solid choice with its actor-based approach.\n\nTwo other options you might consider are:\n\n*   **Bright Data:** If you need a really robust proxy network, they're a leading provider, though their pricing can be complex.\n*   **JigsawStack AI Web Scraper:** Disclosure: I work at JigsawStack. Our scraper lets you describe what you want in natural language, so you don't need to write CSS selectors. We also offer a unified API for other AI tasks like sentiment analysis and translation, which could be useful for processing scraped data.\n\nWhat kind of data are you planning to extract, and what will you do with it? That might help narrow down the best fit.\n",
+    "processed_at": "2026-01-18T13:10:05.673933"
+  },
+  {
+    "title": "r/LocalLLaMA on Reddit: Looking for Open Source AI OCR Solutions - Any Recommendations?",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1jglmv2/looking_for_open_source_ai_ocr_solutions_any/",
+    "snippet": "A lot of people are going to suggest overkill multi-modal models, but I deal with OCR at my job and would recommend <strong>docTR, PaddleOCR, and GOT-OCR</strong>.",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 1,
+      "priority_score": 63,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": null,
+    "processed_at": "2026-01-18T13:10:05.673936"
+  },
+  {
+    "title": "r/startups on Reddit: Suggest OCR API - I will not promote",
+    "url": "https://www.reddit.com/r/startups/comments/1o8vuxv/suggest_ocr_api_i_will_not_promote/",
+    "snippet": "After trying SEVERAL names that were available at that time, I settled on https://www.abbyy.com/ai-document-processing/api/ Good accuracy. I vaguely recall their pricing model to be per page but that may have changed. Check them out for sure. ... Thanks dude. I will check them out!! Continue this thread ... I self host Stirling PDF and it does great at OCR on PDF&#x27;s for supporting CiteSight, plus I can fo all PDF manipulation tasks through the API if I need to add any.",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 4,
+      "priority_score": 62,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "draft_response": "Hey, that's cool you found something that works! For OCR APIs, ABBYY is definitely a solid choice.\n\nTwo other options you might want to explore:\n\n*   **Google Cloud Vision API:** Super robust and scales well, but can get a bit pricey depending on usage.\n*   **JigsawStack's vOCR:** Disclosure: I work at JigsawStack. Our vOCR is trained specifically for messy documents like receipts and IDs, and we have a unified API for 20+ AI tasks. Our pricing is token-based, which some devs find simpler.\n\nHope that helps! Let me know if you have any questions about JigsawStack or OCR in general.\n",
+    "processed_at": "2026-01-18T13:10:05.673938"
+  },
+  {
+    "title": "Best API For PDF Data Extraction (2026) | Parseur\u00ae",
+    "url": "https://parseur.com/blog/best-api-data-extraction",
+    "snippet": "Azure also delivers strong SDK support across languages (Python, .NET, JavaScript, Java) and provides a Document Intelligence Studio for testing and model building. This balance of developer and business-friendly tooling lowers the barrier to entry, especially when finance or operations teams need to experiment without waiting on engineering.",
+    "platform": "other",
+    "source_query": "document extraction API developer",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 6,
+      "priority_score": 62,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "draft_response": "It sounds like you're looking for robust PDF data extraction with good SDK support and a user-friendly interface. Azure Document Intelligence is a solid choice, as you mentioned.\n\nTwo other options you might consider are Google Cloud Document AI and, disclosure: I work at JigsawStack, our vOCR API. JigsawStack's vOCR is designed for messy documents like invoices and receipts, and we offer SDKs in Python, JS, Go, Ruby, and PHP. It might be a good fit if you're dealing with less-than-perfect PDFs.\n\nUltimately, the best API depends on your specific document types and accuracy requirements. What kind of PDFs are you primarily working with? I'm happy to help you evaluate if JigsawStack could be a good fit.\n",
+    "processed_at": "2026-01-18T13:10:05.673940"
+  },
+  {
+    "title": "5 Best Web Scraping Tools (Ranked By Performance, Stability & Price) | by Darshan Khandelwal | Medium",
+    "url": "https://medium.com/@darshankhandelwal12/5-best-web-scraping-tools-ranked-by-performance-stability-price-b3a177516b58",
+    "snippet": "\u00b7Dec 9, 2024 \u00b7 -- Listen \u00b7 Share \u00b7 TL;DR \u00b7 Benchmarked 5 tools on Amazon, Google &amp; Idealista (50 reqs each) for success, speed, and price. Scrapingdog: 1k free credits, ~$0.000067/call, 100% success, fastest on Google; best overall value. ScraperAPI: 5k trial, ~$0.0000997/call; reliable but slower, especially on Google. Scrapingbee: good success rates but slow and costly on Google. Zenrows: proxies + APIs, limited free credits; inconsistent and failed on Idealista.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "competitor_complaint",
+      "relevance_score": 4,
+      "priority_score": 61,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Empathize first, don't trash competitor. Offer JigsawStack as alternative if relevant."
+    },
+    "draft_response": "Thanks for sharing your web scraping benchmark! It's super helpful to see real-world performance data.\n\nBesides the options you mentioned, another approach to consider is using AI-powered web scraping. Instead of relying on CSS selectors, you describe what data you need in natural language.\n\nDisclosure: I work at JigsawStack. Our AI Web Scraper lets you do just that, and we also handle proxy rotation and retries. Two other options in this space are Diffbot and ParseHub, though I haven't seen them benchmarked recently.\n\nWould be curious to know what kind of data you're typically scraping! Happy to help if you have any questions.\n",
+    "processed_at": "2026-01-18T13:10:05.673943"
+  },
+  {
+    "title": "7 Best Apify Alternatives for Reliable Web Scraping Without Marketplace Chaos",
+    "url": "https://www.firecrawl.dev/blog/apify-alternatives",
+    "snippet": "Users report that Apify \u201csometimes fails to do an accurate work and only scrape a few posts\u201d when handling large datasets. One developer confirmed Firecrawl\u2019s speed difference: \u201cMoved our internal agent\u2019s web scraping tool from Apify to Firecrawl because it benchmarked 50x faster with AgentOps.\u201d",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "competitor_complaint",
+      "relevance_score": 4,
+      "priority_score": 61,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Empathize first, don't trash competitor. Offer JigsawStack as alternative if relevant."
+    },
+    "draft_response": "It's definitely frustrating when your scraper misses data, especially at scale. Speed and reliability are key!\n\nBesides Firecrawl (which you mentioned), you might also want to check out JigsawStack's AI Web Scraper. Disclosure: I work at JigsawStack. Our scraper uses natural language input, so you describe *what* you want, not *how* to get it with CSS selectors. It's designed to handle messy real-world sites.\n\nAnother option, depending on your needs, could be ScrapingBee. They're a well-established player.\n\nUltimately, the best choice depends on your specific project. What kind of data volume are you dealing with, and what's your tolerance for errors? Happy to help if you have more questions!\n",
+    "processed_at": "2026-01-18T13:10:05.673945"
+  },
+  {
+    "title": "We Tested It: A Beginner-Friendly Alternative to Apify",
+    "url": "https://thunderbit.com/blog/apify-review-and-alternative",
+    "snippet": "If you want a \u201cclick and go\u201d experience, Apify might not be the best fit. Thunderbit is an designed for business users, sales teams, marketers, real estate agents, and anyone who wants to automate web data collection\u2014without writing a single line of code. AI-Powered Simplicity: Just click \u201cAI Suggest Columns,\u201d and Thunderbit\u2019s AI figures out what data to scrape.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "recommendation_request",
+      "relevance_score": 2,
+      "priority_score": 60,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Provide balanced comparison with 2-3 options. Mention JigsawStack's unified API advantage."
+    },
+    "draft_response": null,
+    "processed_at": "2026-01-18T13:10:05.673946"
+  },
+  {
+    "title": "Free, Unlimited OCR API",
+    "url": "https://developer.puter.com/tutorials/free-unlimited-ocr-api/",
+    "snippet": "Need to extract text from images in your web application? Whether you&#x27;re building a document scanner, digitizing receipts and business cards, or converting handwritten notes to text, this tutorial shows you how to implement OCR (Optical Character Recognition) using Puter.js. Best of all, it&#x27;s completely free with no usage restrictions - no API keys or backend required.",
+    "platform": "other",
+    "source_query": "image to text OCR API",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 4,
+      "priority_score": 56,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "processed_at": "2026-01-18T13:10:05.673948"
+  },
+  {
+    "title": "r/automation on Reddit: Best web scraping tools I\u2019ve tried (and what I learned from each)",
+    "url": "https://www.reddit.com/r/automation/comments/1ncuv8k/best_web_scraping_tools_ive_tried_and_what_i/",
+    "snippet": "Has anyone tried autom. <strong>dev &amp; Scrapingdog&#x27;s Google Search API</strong>? Both have good response time, as well reasonable pricing, atleast better than what other commentators have mentioned here.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 3,
+      "priority_score": 54,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673951"
+  },
+  {
+    "title": "r/LLMDevs on Reddit: What's the best AI web scraping tools or stack currently? Dabbling with workflow automation",
+    "url": "https://www.reddit.com/r/LLMDevs/comments/1djtcus/whats_the_best_ai_web_scraping_tools_or_stack/",
+    "snippet": "I use ScraperAPI, then parse the data through a LLM. Works a treat. ... Lately I\u2019ve been using <strong>Claude / Anthropic</strong>, it seems to work better for this sort of task in my experience. OpenAI also works, not as effective for me though. More replies ...",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 3,
+      "priority_score": 54,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673953"
+  },
+  {
+    "title": "html - How do I prevent site scraping? - Stack Overflow",
+    "url": "https://stackoverflow.com/questions/3161548/how-do-i-prevent-site-scraping",
+    "snippet": "You might also want to make your /jail.html a whole entire website that has the same, exact markup as normal pages, but with fake data (/jail/album/63ajdka, /jail/track/3aads8, etc.). This way, the bad scrapers won&#x27;t be alerted to &quot;unusual input&quot; until you have the chance to block them entirely. ... I&#x27;ve seen this technique referred to as a &quot;honeypot&quot; before.",
+    "platform": "stackoverflow",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 2,
+      "priority_score": 54,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "processed_at": "2026-01-18T13:10:05.673955"
+  },
+  {
+    "title": "r/iOSProgramming on Reddit: which vision OCR model API to use?",
+    "url": "https://www.reddit.com/r/iOSProgramming/comments/1j650jp/which_vision_ocr_model_api_to_use/",
+    "snippet": "Mistral also released an OCR model 2 days ago which might be worth trying. It is way more expensive compared to gemini flash though. And performance might not even be better compared to gemini from what I have read online. https://mistral.ai/en/news/mistral-ocr",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 2,
+      "priority_score": 51,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673958"
+  },
+  {
+    "title": "r/OpenWebUI on Reddit: What does \u201cStandard\u201d mean in the OCR selection of OpenWebUI \u2014 is Mistral API worth it, or should I use a Docker container (Docling, Tika, etc.)?",
+    "url": "https://www.reddit.com/r/OpenWebUI/comments/1ovbvsu/what_does_standard_mean_in_the_ocr_selection_of/",
+    "snippet": "I use <strong>Mistral OCR</strong> because it seems to handle tables and charts better than Tika. I\u2019m thinking about trying Docling at some point because I would like some local processing rather than over-relying on multiple external services.",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 2,
+      "priority_score": 51,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673960"
+  },
+  {
+    "title": "r/webscraping on Reddit: Any services (like scrapingfish, bee, etc) that provide network request interception and responses vs. just returning HTML related data?",
+    "url": "https://www.reddit.com/r/webscraping/comments/13jp1wi/any_services_like_scrapingfish_bee_etc_that/",
+    "snippet": "I&#x27;ve seen services like scrapingfish where you provide a URL and their API can return the HTML or extract elements out of the HTML according to\u2026",
+    "platform": "reddit",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 2,
+      "priority_score": 51,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673962"
+  },
+  {
+    "title": "5 Best Apify Alternatives of 2025 [No-Code & APIs]",
+    "url": "https://www.lobstr.io/blog/apify-alternative",
+    "snippet": "You know, the ones that charge you for actors, proxies, resources, and your will to live. So we made something that actually works. Simpler, better and faster. <strong>Lobstr.io&#x27;s cloud-based scrapers</strong> cover 14 platforms and 10 key scraping use cases.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 4,
+      "priority_score": 51,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673965"
+  },
+  {
+    "title": "Best Apify Alternative for Google Maps Scraping: I Tested Apify vs Scrap.io | Scrap.io",
+    "url": "https://scrap.io/best-apify-alternative-google-maps-scraping-tested-comparison",
+    "snippet": "Option two: Web scraping. Modern web scraping tools and Google Maps scrapers allow you to gather data much faster. In the world of scraping, there are a whole bunch of tools available. Today, we&#x27;re going to compare two of them: Apify and <strong>Scrap.io</strong>.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 4,
+      "priority_score": 51,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673967"
+  },
+  {
+    "title": "r/Entrepreneur on Reddit: Best web scraping tools (ideally premium instead of open source)?",
+    "url": "https://www.reddit.com/r/Entrepreneur/comments/1pc9u5k/best_web_scraping_tools_ideally_premium_instead/",
+    "snippet": "Setup is literally one line in Playwright: proxy_server=http:// user:pass@endpoint:port. Heads up: latency\u2019s a tad higher so bump your timeouts. If you need turnkey flows stick with Apify, but tbh proxies are the secret sauce no one markets. ... Check out Bright Data&#x27;s scraper APIs.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "project_showcase",
+      "relevance_score": 5,
+      "priority_score": 50,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Show genuine interest. Ask follow-up questions. Only mention JigsawStack if relevant."
+    },
+    "processed_at": "2026-01-18T13:10:05.673969"
+  },
+  {
+    "title": "10 Best Tips on How to Not Get Blocked When Web Scraping",
+    "url": "https://www.scraperapi.com/blog/10-tips-for-web-scraping/",
+    "snippet": "<strong>Use randomized delays (anywhere between 2-10 seconds, for example) in order to build a web scraper that can avoid being blocked</strong>. Also, remember to be polite. If you send requests too fast, you can crash the website for everyone.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 2,
+      "priority_score": 50,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "processed_at": "2026-01-18T13:10:05.673972"
+  },
+  {
+    "title": "How to Safely Conduct Web Scraping Without Getting Blocked?",
+    "url": "https://www.promptcloud.com/blog/web-scraping-without-getting-blocked-or-banned/",
+    "snippet": "Key strategies include: <strong>Diversifying proxy providers to prevent dependency on a single source</strong>. Regularly updating the pool of IP addresses to stay ahead of detection tools. Implementing request throttling mechanisms to mimic human browsing behavior.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "question_seeking_solution",
+      "relevance_score": 2,
+      "priority_score": 50,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Give helpful answer first. Mention JigsawStack only if naturally fits."
+    },
+    "processed_at": "2026-01-18T13:10:05.673974"
+  },
+  {
+    "title": "r/googlecloud on Reddit: PDF text extraction using Document AI vs Gemini",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1d1cxjw/pdf_text_extraction_using_document_ai_vs_gemini/",
+    "snippet": "What are your experiences on using one vs. the other? Document AI seems to be working decently enough for my purposes, but more expensive. It seems\u2026",
+    "platform": "reddit",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "comparison_discussion",
+      "relevance_score": 1,
+      "priority_score": 48,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Be balanced and honest. Acknowledge where competitors are stronger."
+    },
+    "processed_at": "2026-01-18T13:10:05.673976"
+  },
+  {
+    "title": "5 Best Web Scraping APIs for 2024: Ultimate Feature Comparison Guide",
+    "url": "https://coefficient.io/web-scraping-apis",
+    "snippet": "Compare the top web scraping APIs of 2024, including <strong>ScrapingBee, Zyte, Apify, ScraperAPI, and Bright Data</strong>. Features, pricing, and expert insights for every budget and need.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 8,
+      "priority_score": 48,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.673978"
+  },
+  {
+    "title": "r/PrivatePackets on Reddit: The Ultimate Guide to the Best Web Scraping APIs in 2025: Scrape Smarter, Not Harder",
+    "url": "https://www.reddit.com/r/PrivatePackets/comments/1k00j08/the_ultimate_guide_to_the_best_web_scraping_apis/",
+    "snippet": "Each one brings something unique to the table, so let\u2019s break it down. ... <strong>ScraperAPI is the go-to for developers who want a no-fuss solution</strong>. It handles proxy rotation, headless browsers, and CAPTCHAs, making it a breeze to scrape even tricky ...",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 5,
+      "priority_score": 45,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.673981"
+  },
+  {
+    "title": "Best 7 Web Scraping APIs for 2026",
+    "url": "https://medium.com/@datajournal/best-7-web-scraping-apis-for-2024-fbbdcf7b88f4",
+    "snippet": "<strong>ScraperAPI</strong>: Affordable, multi-language support for unprotected sites. Oxylabs: High-quality proxies, AI-based data parsing. ScrapingBee: Handles challenging sites with CAPTCHA solving. Apify: Easy-to-use platform with pre-built scrapers.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 7,
+      "priority_score": 40,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": true,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673983"
+  },
+  {
+    "title": "r/webscraping on Reddit: Best web scraping api's at the moment?",
+    "url": "https://www.reddit.com/r/webscraping/comments/1016j3l/best_web_scraping_apis_at_the_moment/",
+    "snippet": "I just tried it on a cloudflare protected URL and it got the response quicker than paid services like ScrapeOps \ud83e\udd2f \u00b7 This is awesome. Haven&#x27;t tested it at scale yet ... Somehow, 500,000 per month per month for free, 1000 per hour. ... that sounds like the kind of secret i wouldn&#x27;t be sharing if i wanted to keep it free ;) More replies More replies More replies More replies ... Scrapfly definitely the best at the moment, to have tested and used almost all serious web scraping api, switching to their solution was day and night for us (real estate company), ~80 targets migrated for now, before/after stats are greatly improved.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673985"
+  },
+  {
+    "title": "r/aiagents on Reddit: What's a good / best est API for web scraping?",
+    "url": "https://www.reddit.com/r/aiagents/comments/1or97ko/whats_a_good_best_est_api_for_web_scraping/",
+    "snippet": "I\u2019d try Apify. Their scrapers handle proxies, JS rendering, and rate limits without you managing browsers yourself.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673988"
+  },
+  {
+    "title": "r/artificial on Reddit: Mistral\u2019s New OCR API is a Game Changer for AI-Ready Documents!",
+    "url": "https://www.reddit.com/r/artificial/comments/1j5k4v6/mistrals_new_ocr_api_is_a_game_changer_for/",
+    "snippet": "I was more focus on the fix of ... table I&#x27;d strongly advice you to <strong>leverage aistudio and ask it to convert the doc to mardown (to use pandoc to convert it back), and/or phi-4-multimodal</strong> !...",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673990"
+  },
+  {
+    "title": "ScrapingBee \u2013 The Best Web Scraping API",
+    "url": "https://www.scrapingbee.com/",
+    "snippet": "<strong>ScrapingBee</strong> is the best web scraping API that handles proxies and headless browsers for you \u2014 so you can focus on extracting the data you need.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 6,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673992"
+  },
+  {
+    "title": "Top Web Scraping APIs And Tools In 2024 | REVERB",
+    "url": "https://reverbico.com/blog/top-web-scraping-apis-and-tools-in-2024/",
+    "snippet": "We\u2019ve compiled a list of the best tools for data extraction in 2024 that offer feature-rich solutions at optimal prices. ScrapingAnt is a leading web scraping tool providing over 3 million proxies across the world. It offers one of the best scraping APIs in 2024, allowing customers to scrape the web efficiently and without CAPTCHAs.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 6,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673995"
+  },
+  {
+    "title": "Best web scraping APIs in 2026",
+    "url": "https://blog.apify.com/best-web-scraping-api/",
+    "snippet": "Apify also maintains an open-source web scraping and browser automation library for Node.js, Crawlee \u00b7 Includes scheduling, monitoring, and management tools for long-running scraping jobs. ... Flexibility - you can define custom scraping tasks using JavaScript or Python, or choose a pre-built scraper from Apify Store",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 6,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673997"
+  },
+  {
+    "title": "5 Best ScrapingBee Alternatives in 2025 | Scrape.do",
+    "url": "https://scrape.do/blog/scrapingbee-alternatives/",
+    "snippet": "The table below compares ScrapingBee with five alternatives based on independent benchmark data from the best web scraping APIs; run across <strong>Amazon, Indeed, GitHub, Zillow, Capterra, Google, and X (Twitter).</strong>",
+    "platform": "other",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 6,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.673999"
+  },
+  {
+    "title": "Top 10 Apify Alternatives & Competitors in 2026 | G2",
+    "url": "https://www.g2.com/products/apify/competitors/alternatives",
+    "snippet": "The best Apify alternatives are <strong>Bright Data, Decodo (formerly Smartproxy), and Oxylabs</strong>. Find top-ranking free &amp; paid apps similar to Apify for your Data Extraction Tools needs. Read the latest reviews, pricing details, and features.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 6,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674001"
+  },
+  {
+    "title": "r/SaaS on Reddit: Amazon Textract or similar?",
+    "url": "https://www.reddit.com/r/SaaS/comments/17r0xnw/amazon_textract_or_similar/",
+    "snippet": "I wrote a detailed blog post with our findings here: https://persumi.com/u/fredwu/tech/e/blog/p/comparison-of-ai-ocr-tools-microsoft-azure-ai-document-intelligence-google-cloud-document-ai-aws-textract-and-others",
+    "platform": "reddit",
+    "source_query": "AWS Textract alternative OCR",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 37,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674004"
+  },
+  {
+    "title": "r/learnpython on Reddit: Best current web scraping solutions / stack for large projects?",
+    "url": "https://www.reddit.com/r/learnpython/comments/1c08y8p/best_current_web_scraping_solutions_stack_for/",
+    "snippet": "Web-Scraper with XHTML, API&#x27;s and Javascript.",
+    "platform": "reddit",
+    "source_query": "best web scraping API reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 2,
+      "priority_score": 36,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674006"
+  },
+  {
+    "title": "r/MachineLearning on Reddit: [P] Choosing an OCR",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/i98wr6/p_choosing_an_ocr/",
+    "snippet": "That is a very difficult example image to OCR. PyTesseract will fail you unless you have magical OpenCV pre-processing powers. If this is the EasyOCR you&#x27;re talking about: https://github.com/JaidedAI/EasyOCR, then I&#x27;d say that&#x27;s your best bet. Otherwise, it&#x27;s a tough space outside of a few smaller CNN repos on github that you&#x27;ll have to train yourself. If you&#x27;re ok paying or using an API, you can try: https://cloud.google.com/vision/docs/ocr https://github.com/NanoNets/nanonets-ocr-sample-python",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 2,
+      "priority_score": 36,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674008"
+  },
+  {
+    "title": "Web Scraping without getting blocked (2025 Solutions) | ScrapingBee",
+    "url": "https://www.scrapingbee.com/blog/web-scraping-without-getting-blocked/",
+    "snippet": "Your scraper should ignore these links. Link relevance: Only follow links that are relevant to your scraping objectives. Irrelevant links might be decoys. To effectively bypass honeypots, consider these best practices: Respect robots.txt: Adhering to the guidelines in this file helps avoid areas likely to contain honeypots.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 4,
+      "priority_score": 36,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674010"
+  },
+  {
+    "title": "Comparisons Between Top 3 APIs for OCR",
+    "url": "https://pdf.wondershare.com/ocr/api-for-ocr.html",
+    "snippet": "Textract OCR is based on a deep-learning neural network. If someone verifies the extracted information (human in the loop), it can tune to the data and leverage the accuracy on the architecture. However, it isn\u2019t completely customizable or trained on a custom dataset. There are four different APIs in Amazon Textract: District Document Text API, Analyze Document API, Analyze Expense API and Analyze ID API.",
+    "platform": "other",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 4,
+      "priority_score": 36,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674012"
+  },
+  {
+    "title": "The 12 Best Apify Alternatives for Web Scraping in 2025",
+    "url": "https://www.scraperapi.com/blog/apify-alternatives/",
+    "snippet": "<strong>ScraperAPI</strong> uses AI-driven machine learning and statistical analysis to optimize proxy usage, ensuring requests are routed intelligently. This reduces overhead costs and enhances success rates.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 4,
+      "priority_score": 36,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674015"
+  },
+  {
+    "title": "Scrapfly Data Extraction API for developers",
+    "url": "https://scrapfly.io/extraction-api",
+    "snippet": "Extraction HTTP API can be accessed in any http client like curl, httpie or any http client library in any programming language. For first-class support we offer <strong>Python and Typescript SDKs</strong>. The Extraction API currently supports most text documents ...",
+    "platform": "other",
+    "source_query": "document extraction API developer",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 5,
+      "priority_score": 34,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674017"
+  },
+  {
+    "title": "What Is a Document Extraction API? (2026) | Parseur\u00ae",
+    "url": "https://parseur.com/blog/document-extraction-api",
+    "snippet": "Automated Extraction: Turn PDFs, emails, and scans into structured JSON or CSV. Parseur Advantage: Combines a developer-friendly API with a simplified web app for monitoring, management, and setup.",
+    "platform": "other",
+    "source_query": "document extraction API developer",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 5,
+      "priority_score": 34,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674019"
+  },
+  {
+    "title": "r/SaaS on Reddit: What\u2019s the Best API for PDF Data Extraction AND the Best API for Filling PDFs?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1mk4bw1/whats_the_best_api_for_pdf_data_extraction_and/",
+    "snippet": "The pricing models vary wildly too - some charge per page, others per API call, so definitely factor that into your decision based on your expected volume. Speed wise, most modern APIs are pretty fast, but accuracy is where you&#x27;ll see the biggest differences, especially if you&#x27;re dealing with varied document formats from different sources.",
+    "platform": "reddit",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 3,
+      "priority_score": 34,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674021"
+  },
+  {
+    "title": "r/ChatGPTPro on Reddit: Best tool for OCR and AI in combination",
+    "url": "https://www.reddit.com/r/ChatGPTPro/comments/1e6e98g/best_tool_for_ocr_and_ai_in_combination/",
+    "snippet": "... tesseract: this is a popular ... (nlp) library like spacy or nltk to create a simple question-answering system. <strong>google cloud vision api</strong>: this service provides ocr functionality, and you can pair it with google&#x27;s dialogflow ...",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674024"
+  },
+  {
+    "title": "r/FlutterDev on Reddit: Best ID verification API for Flutter? (OCR + Face Check, EU if possible)",
+    "url": "https://www.reddit.com/r/FlutterDev/comments/1n3ndsw/best_id_verification_api_for_flutter_ocr_face/",
+    "snippet": "Share \u00b7 Share \u00b7 Sort by: Best \u00b7 Open comment sort options \u00b7 Best \u00b7 Top \u00b7 New \u00b7 Controversial \u00b7 Old \u00b7 Q&amp;A \u00b7 flutterWithChris \u00b7 \u2022 3mo ago \u00b7 <strong>Use stripe</strong>, they have a simple API and it&#x27;s obviously a well built system.",
+    "platform": "reddit",
+    "source_query": "OCR API recommendation reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674026"
+  },
+  {
+    "title": "PDF to Text API \u2013 Extract text from PDF",
+    "url": "https://www.convertapi.com/pdf-to-txt",
+    "snippet": "Highest rated File Conversion API ... for our document automation workflows. <strong>Their conversion accuracy and API reliability are unmatched in the industry for over 7 years</strong>.&quot;...",
+    "platform": "other",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674028"
+  },
+  {
+    "title": "Free OCR API",
+    "url": "https://ocr.space/ocrapi",
+    "snippet": "Free OCR API. Code snippets for calling the REST API. The OCR API takes an image or multi-page PDF document as input.",
+    "platform": "other",
+    "source_query": "image to text OCR API",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674031"
+  },
+  {
+    "title": "The Best Web Scraping APIs for 2026 - Proxyway",
+    "url": "https://proxyway.com/best/best-web-scraping-apis",
+    "snippet": "Some API services include parsing functionality, so you\u2019ll get structured results in formats like JSON or CSV. However, specific features will vary depending on the service. It overcomes website protection mechanisms for you. The scraper handles IP blocks, CAPTCHA challenges, and other website protection mechanisms.",
+    "platform": "other",
+    "source_query": "best API for scraping websites",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674033"
+  },
+  {
+    "title": "6 ScrapingBee Alternatives for Faster, AI-Optimized, and Cost-Effective Web Scraping",
+    "url": "https://www.firecrawl.dev/blog/scrapingbee-alternatives",
+    "snippet": "The platform provides custom scrapers for a handful of popular domains (Amazon, Google), but there\u2019s no plain-English instruction interface like ScrapingBee\u2019s AI engine or Firecrawl\u2019s natural language extraction. For teams prioritizing speed and cost over AI-powered extraction, Scrape.do delivers the best performance-to-price ratio among tested alternatives.",
+    "platform": "other",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674035"
+  },
+  {
+    "title": "Best ScrapingBee alternatives",
+    "url": "https://blog.apify.com/scrapingbee-alternatives/",
+    "snippet": "ScrapingBee is a prominent player in the field of web scraping. But what are the alternatives? Here are 10, from APIs to full-stack platforms.",
+    "platform": "other",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674038"
+  },
+  {
+    "title": "ScrapingBee Alternatives: Top 12 Web Scraping Tools & Similar Apps | AlternativeTo",
+    "url": "https://alternativeto.net/software/scrapingninja/",
+    "snippet": "The best ScrapingBee alternatives are Scrapy, Reworkd and Portia. Our crowd-sourced lists contains more than 50 apps similar to ScrapingBee for Web-based, SaaS, Windows, Mac and more.",
+    "platform": "other",
+    "source_query": "ScrapingBee alternative reddit",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674040"
+  },
+  {
+    "title": "PhantomBuster alternative \u00b7 Apify",
+    "url": "https://apify.com/alternatives/phantombuster-alternative",
+    "snippet": "Can <strong>PhantomBuster&#x27;s data extraction tools</strong> compete with Apify&#x27;s versatile Actors? Here&#x27;s why Apify wins hands down.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 4,
+      "priority_score": 31,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674042"
+  },
+  {
+    "title": "Web Scraping Without Getting Blocked Guide",
+    "url": "https://brightdata.com/blog/web-data/web-scraping-without-getting-blocked",
+    "snippet": "... Don\u2019t bombard the servers with incessant requests: <strong>Allow sufficient time gaps between requests</strong>. Some websites may detect and block web scrapers that extract large amounts of data quickly because it doesn\u2019t seem like human behavior.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "tutorial_or_guide",
+      "relevance_score": 2,
+      "priority_score": 30,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Add value with additional tips. Mention JigsawStack only if directly applicable."
+    },
+    "processed_at": "2026-01-18T13:10:05.674045"
+  },
+  {
+    "title": "GitHub - CatchTheTornado/text-extract-api: Document (PDF, Word, PPTX ...) extraction and parse API using state of the art modern OCRs + Ollama supported models. Anonymize documents. Remove PII. Convert any document or picture to structured JSON or Markdown",
+    "url": "https://github.com/CatchTheTornado/text-extract-api",
+    "snippet": "Convert any image, PDF or Office document to Markdown text or JSON structured document with super-high accuracy, including tabular data, numbers or math formulas. The API is built with FastAPI and uses Celery for asynchronous task processing.",
+    "platform": "other",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 3,
+      "priority_score": 28,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674047"
+  },
+  {
+    "title": "PDF Extract API | Adobe PDF Services",
+    "url": "https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/",
+    "snippet": "The PDF Extract API provides a ... aggregation, management, and search. The PDF Extract API can be embedded into any application using the <strong>PDFServices SDK</strong> for Node.js, Python, .NET and Java. Start with a Free Tier which includes 500 free Document Transactions per ...",
+    "platform": "other",
+    "source_query": "document extraction API developer",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674049"
+  },
+  {
+    "title": "14 Ways for Web Scraping Without Getting Blocked - ZenRows",
+    "url": "https://www.zenrows.com/blog/web-scraping-without-getting-blocked",
+    "snippet": "ZenRows API handles rotating proxies and headless browsers for you. Try for FREE \u00b7 To avoid getting blocked while web scraping, you should <strong>interact with the target website like a regular user</strong>.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674051"
+  },
+  {
+    "title": "8 Tips To Avoid Getting Blocked While Web Scraping (Updated)",
+    "url": "https://www.scrapingdog.com/blog/how-to-avoid-getting-blocked-while-scraping/",
+    "snippet": "On top of that <strong>using IP and User-Agent Rotation</strong> will make your scraper unbreakable. You can scrape any website be it dynamic or static. I am pretty sure using these techniques you will be able to beat 99.99% anti-scraping mechanisms.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674054"
+  },
+  {
+    "title": "15 Methods to Not Get Blocked Web Scraping",
+    "url": "https://roundproxies.com/blog/web-scraping-without-getting-blocked/",
+    "snippet": "Web scraping without getting blocked is about <strong>respecting the site&#x27;s resources, mimicking human behavior, and continuously adapting</strong>. No single technique is a silver bullet, but combining several thoughtfully will keep your scrapers running smoothly.",
+    "platform": "other",
+    "source_query": "web scraping without getting blocked",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674056"
+  },
+  {
+    "title": "PDF into Text API | Zyla API Hub",
+    "url": "https://zylalabs.com/api-marketplace/pdf/pdf+into+text+api/2049",
+    "snippet": "Data accuracy is maintained through advanced algorithms that ensure precise extraction of text from PDFs. The API is designed to handle various content types and layouts, minimizing errors during the conversion process.",
+    "platform": "other",
+    "source_query": "PDF to text API comparison",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674058"
+  },
+  {
+    "title": "Top Free OCR tools, APIs, and Open Source models | Eden AI",
+    "url": "https://www.edenai.co/post/top-free-ocr-tools-apis-and-open-source-models",
+    "snippet": "Here is the list (in alphabetical order): ... <strong>Amazon Rekognition</strong> can identify text within pictures and videos and convert it to text that can be read by a machine. This can be used to create solutions using machine-readable text detection in images.",
+    "platform": "other",
+    "source_query": "image to text OCR API",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674061"
+  },
+  {
+    "title": "The 11 best web scraping tools for 2026",
+    "url": "https://blog.apify.com/best-web-scraping-tools/",
+    "snippet": "Web scraping platforms, APIs, and no-code or low-code scrapers. Based on five criteria, we list the top 11 web scraping tools for the year.",
+    "platform": "other",
+    "source_query": "Apify alternative web scraping",
+    "ai_overview": "",
+    "classification": {
+      "intent": "general_discussion",
+      "relevance_score": 2,
+      "priority_score": 25,
+      "sentiment": "neutral",
+      "emotion": "unknown",
+      "sentiment_score": 0.5,
+      "should_respond": false,
+      "response_approach": "Contribute thoughtfully. Light touch on JigsawStack if any."
+    },
+    "processed_at": "2026-01-18T13:10:05.674063"
+  }
+]

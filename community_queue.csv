@@ -1,0 +1,67 @@
+Priority,Platform,Intent,Relevance,Sentiment,Title,URL,Should Respond,Has Draft
+78,reddit,recommendation_request,6,neutral,r/SaaS on Reddit: Built a highly customisable OCR-as-a-Service API - Here's what we learned,https://www.reddit.com/r/SaaS/comments/1hk0vcg/built_a_highly_customisable_ocrasaservice_api/,True,True
+75,reddit,recommendation_request,5,neutral,r/softwaredevelopment on Reddit: Better Alternative to AWS Textract?,https://www.reddit.com/r/softwaredevelopment/comments/12hw4l3/better_alternative_to_aws_textract/,True,True
+73,other,competitor_complaint,8,neutral,"5 Best Web Scraping APIs in 2026 (Fast, Scalable & Easy to Use)",https://www.scrapingdog.com/blog/best-web-scraping-apis/,True,True
+72,reddit,recommendation_request,4,neutral,r/MarketingMentor on Reddit: What are the best web scraping tools of 2024? Any of these any good?,https://www.reddit.com/r/MarketingMentor/comments/1eg331a/what_are_the_best_web_scraping_tools_of_2024_any/,True,True
+72,reddit,recommendation_request,4,neutral,r/dotnet on Reddit: OCR Libraries suggestions?,https://www.reddit.com/r/dotnet/comments/1fi1vq4/ocr_libraries_suggestions/,True,True
+72,reddit,recommendation_request,4,neutral,Open-source alternatives to Apify for web scraping and automation? : r/opensource,https://www.reddit.com/r/opensource/comments/1fxf960/opensource_alternatives_to_apify_for_web_scraping/,True,True
+66,reddit,recommendation_request,2,neutral,r/webscraping on Reddit: Best Web Scraping Tools 2024,https://www.reddit.com/r/webscraping/comments/1fo08wy/best_web_scraping_tools_2024/,False,False
+66,other,recommendation_request,4,neutral,3 Scrapingbee Alternatives You Can Try in 2026 | by Darshan Khandelwal | Medium,https://medium.com/@darshankhandelwal12/3-scrapingbee-alternatives-you-can-try-in-2025-4d8c9ab70014,True,True
+65,other,question_seeking_solution,7,neutral,Alternatives · Apify,https://apify.com/alternatives,True,True
+63,reddit,recommendation_request,1,neutral,r/LocalLLaMA on Reddit: Looking for Open Source AI OCR Solutions - Any Recommendations?,https://www.reddit.com/r/LocalLLaMA/comments/1jglmv2/looking_for_open_source_ai_ocr_solutions_any/,False,False
+62,reddit,question_seeking_solution,4,neutral,r/startups on Reddit: Suggest OCR API - I will not promote,https://www.reddit.com/r/startups/comments/1o8vuxv/suggest_ocr_api_i_will_not_promote/,True,True
+62,other,question_seeking_solution,6,neutral,Best API For PDF Data Extraction (2026) | Parseur®,https://parseur.com/blog/best-api-data-extraction,True,True
+61,other,competitor_complaint,4,neutral,"5 Best Web Scraping Tools (Ranked By Performance, Stability & Price) | by Darshan Khandelwal | Mediu",https://medium.com/@darshankhandelwal12/5-best-web-scraping-tools-ranked-by-performance-stability-price-b3a177516b58,True,True
+61,other,competitor_complaint,4,neutral,7 Best Apify Alternatives for Reliable Web Scraping Without Marketplace Chaos,https://www.firecrawl.dev/blog/apify-alternatives,True,True
+60,other,recommendation_request,2,neutral,We Tested It: A Beginner-Friendly Alternative to Apify,https://thunderbit.com/blog/apify-review-and-alternative,False,False
+56,other,question_seeking_solution,4,neutral,"Free, Unlimited OCR API",https://developer.puter.com/tutorials/free-unlimited-ocr-api/,True,False
+54,reddit,comparison_discussion,3,neutral,r/automation on Reddit: Best web scraping tools I’ve tried (and what I learned from each),https://www.reddit.com/r/automation/comments/1ncuv8k/best_web_scraping_tools_ive_tried_and_what_i/,False,False
+54,reddit,comparison_discussion,3,neutral,r/LLMDevs on Reddit: What's the best AI web scraping tools or stack currently? Dabbling with workflo,https://www.reddit.com/r/LLMDevs/comments/1djtcus/whats_the_best_ai_web_scraping_tools_or_stack/,False,False
+54,stackoverflow,question_seeking_solution,2,neutral,html - How do I prevent site scraping? - Stack Overflow,https://stackoverflow.com/questions/3161548/how-do-i-prevent-site-scraping,False,False
+51,reddit,comparison_discussion,2,neutral,r/iOSProgramming on Reddit: which vision OCR model API to use?,https://www.reddit.com/r/iOSProgramming/comments/1j650jp/which_vision_ocr_model_api_to_use/,False,False
+51,reddit,comparison_discussion,2,neutral,r/OpenWebUI on Reddit: What does “Standard” mean in the OCR selection of OpenWebUI — is Mistral API ,https://www.reddit.com/r/OpenWebUI/comments/1ovbvsu/what_does_standard_mean_in_the_ocr_selection_of/,False,False
+51,reddit,comparison_discussion,2,neutral,"r/webscraping on Reddit: Any services (like scrapingfish, bee, etc) that provide network request int",https://www.reddit.com/r/webscraping/comments/13jp1wi/any_services_like_scrapingfish_bee_etc_that/,False,False
+51,other,comparison_discussion,4,neutral,5 Best Apify Alternatives of 2025 [No-Code & APIs],https://www.lobstr.io/blog/apify-alternative,True,False
+51,other,comparison_discussion,4,neutral,Best Apify Alternative for Google Maps Scraping: I Tested Apify vs Scrap.io | Scrap.io,https://scrap.io/best-apify-alternative-google-maps-scraping-tested-comparison,True,False
+50,reddit,project_showcase,5,neutral,r/Entrepreneur on Reddit: Best web scraping tools (ideally premium instead of open source)?,https://www.reddit.com/r/Entrepreneur/comments/1pc9u5k/best_web_scraping_tools_ideally_premium_instead/,True,False
+50,other,question_seeking_solution,2,neutral,10 Best Tips on How to Not Get Blocked When Web Scraping,https://www.scraperapi.com/blog/10-tips-for-web-scraping/,False,False
+50,other,question_seeking_solution,2,neutral,How to Safely Conduct Web Scraping Without Getting Blocked?,https://www.promptcloud.com/blog/web-scraping-without-getting-blocked-or-banned/,False,False
+48,reddit,comparison_discussion,1,neutral,r/googlecloud on Reddit: PDF text extraction using Document AI vs Gemini,https://www.reddit.com/r/googlecloud/comments/1d1cxjw/pdf_text_extraction_using_document_ai_vs_gemini/,False,False
+48,other,tutorial_or_guide,8,neutral,5 Best Web Scraping APIs for 2024: Ultimate Feature Comparison Guide,https://coefficient.io/web-scraping-apis,True,False
+45,reddit,tutorial_or_guide,5,neutral,r/PrivatePackets on Reddit: The Ultimate Guide to the Best Web Scraping APIs in 2025: Scrape Smarter,https://www.reddit.com/r/PrivatePackets/comments/1k00j08/the_ultimate_guide_to_the_best_web_scraping_apis/,True,False
+40,other,general_discussion,7,neutral,Best 7 Web Scraping APIs for 2026,https://medium.com/@datajournal/best-7-web-scraping-apis-for-2024-fbbdcf7b88f4,True,False
+37,reddit,general_discussion,4,neutral,r/webscraping on Reddit: Best web scraping api's at the moment?,https://www.reddit.com/r/webscraping/comments/1016j3l/best_web_scraping_apis_at_the_moment/,False,False
+37,reddit,general_discussion,4,neutral,r/aiagents on Reddit: What's a good / best est API for web scraping?,https://www.reddit.com/r/aiagents/comments/1or97ko/whats_a_good_best_est_api_for_web_scraping/,False,False
+37,reddit,general_discussion,4,neutral,r/artificial on Reddit: Mistral’s New OCR API is a Game Changer for AI-Ready Documents!,https://www.reddit.com/r/artificial/comments/1j5k4v6/mistrals_new_ocr_api_is_a_game_changer_for/,False,False
+37,other,general_discussion,6,neutral,ScrapingBee – The Best Web Scraping API,https://www.scrapingbee.com/,False,False
+37,other,general_discussion,6,neutral,Top Web Scraping APIs And Tools In 2024 | REVERB,https://reverbico.com/blog/top-web-scraping-apis-and-tools-in-2024/,False,False
+37,other,general_discussion,6,neutral,Best web scraping APIs in 2026,https://blog.apify.com/best-web-scraping-api/,False,False
+37,other,general_discussion,6,neutral,5 Best ScrapingBee Alternatives in 2025 | Scrape.do,https://scrape.do/blog/scrapingbee-alternatives/,False,False
+37,other,general_discussion,6,neutral,Top 10 Apify Alternatives & Competitors in 2026 | G2,https://www.g2.com/products/apify/competitors/alternatives,False,False
+37,reddit,general_discussion,4,neutral,r/SaaS on Reddit: Amazon Textract or similar?,https://www.reddit.com/r/SaaS/comments/17r0xnw/amazon_textract_or_similar/,False,False
+36,reddit,tutorial_or_guide,2,neutral,r/learnpython on Reddit: Best current web scraping solutions / stack for large projects?,https://www.reddit.com/r/learnpython/comments/1c08y8p/best_current_web_scraping_solutions_stack_for/,False,False
+36,reddit,tutorial_or_guide,2,neutral,r/MachineLearning on Reddit: [P] Choosing an OCR,https://www.reddit.com/r/MachineLearning/comments/i98wr6/p_choosing_an_ocr/,False,False
+36,other,tutorial_or_guide,4,neutral,Web Scraping without getting blocked (2025 Solutions) | ScrapingBee,https://www.scrapingbee.com/blog/web-scraping-without-getting-blocked/,False,False
+36,other,tutorial_or_guide,4,neutral,Comparisons Between Top 3 APIs for OCR,https://pdf.wondershare.com/ocr/api-for-ocr.html,False,False
+36,other,tutorial_or_guide,4,neutral,The 12 Best Apify Alternatives for Web Scraping in 2025,https://www.scraperapi.com/blog/apify-alternatives/,False,False
+34,other,general_discussion,5,neutral,Scrapfly Data Extraction API for developers,https://scrapfly.io/extraction-api,False,False
+34,other,general_discussion,5,neutral,What Is a Document Extraction API? (2026) | Parseur®,https://parseur.com/blog/document-extraction-api,False,False
+34,reddit,general_discussion,3,neutral,r/SaaS on Reddit: What’s the Best API for PDF Data Extraction AND the Best API for Filling PDFs?,https://www.reddit.com/r/SaaS/comments/1mk4bw1/whats_the_best_api_for_pdf_data_extraction_and/,False,False
+31,reddit,general_discussion,2,neutral,r/ChatGPTPro on Reddit: Best tool for OCR and AI in combination,https://www.reddit.com/r/ChatGPTPro/comments/1e6e98g/best_tool_for_ocr_and_ai_in_combination/,False,False
+31,reddit,general_discussion,2,neutral,"r/FlutterDev on Reddit: Best ID verification API for Flutter? (OCR + Face Check, EU if possible)",https://www.reddit.com/r/FlutterDev/comments/1n3ndsw/best_id_verification_api_for_flutter_ocr_face/,False,False
+31,other,general_discussion,4,neutral,PDF to Text API – Extract text from PDF,https://www.convertapi.com/pdf-to-txt,False,False
+31,other,general_discussion,4,neutral,Free OCR API,https://ocr.space/ocrapi,False,False
+31,other,general_discussion,4,neutral,The Best Web Scraping APIs for 2026 - Proxyway,https://proxyway.com/best/best-web-scraping-apis,False,False
+31,other,general_discussion,4,neutral,"6 ScrapingBee Alternatives for Faster, AI-Optimized, and Cost-Effective Web Scraping",https://www.firecrawl.dev/blog/scrapingbee-alternatives,False,False
+31,other,general_discussion,4,neutral,Best ScrapingBee alternatives,https://blog.apify.com/scrapingbee-alternatives/,False,False
+31,other,general_discussion,4,neutral,ScrapingBee Alternatives: Top 12 Web Scraping Tools & Similar Apps | AlternativeTo,https://alternativeto.net/software/scrapingninja/,False,False
+31,other,general_discussion,4,neutral,PhantomBuster alternative · Apify,https://apify.com/alternatives/phantombuster-alternative,False,False
+30,other,tutorial_or_guide,2,neutral,Web Scraping Without Getting Blocked Guide,https://brightdata.com/blog/web-data/web-scraping-without-getting-blocked,False,False
+28,other,general_discussion,3,neutral,"GitHub - CatchTheTornado/text-extract-api: Document (PDF, Word, PPTX ...) extraction and parse API u",https://github.com/CatchTheTornado/text-extract-api,False,False
+25,other,general_discussion,2,neutral,PDF Extract API | Adobe PDF Services,https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/,False,False
+25,other,general_discussion,2,neutral,14 Ways for Web Scraping Without Getting Blocked - ZenRows,https://www.zenrows.com/blog/web-scraping-without-getting-blocked,False,False
+25,other,general_discussion,2,neutral,8 Tips To Avoid Getting Blocked While Web Scraping (Updated),https://www.scrapingdog.com/blog/how-to-avoid-getting-blocked-while-scraping/,False,False
+25,other,general_discussion,2,neutral,15 Methods to Not Get Blocked Web Scraping,https://roundproxies.com/blog/web-scraping-without-getting-blocked/,False,False
+25,other,general_discussion,2,neutral,PDF into Text API | Zyla API Hub,https://zylalabs.com/api-marketplace/pdf/pdf+into+text+api/2049,False,False
+25,other,general_discussion,2,neutral,"Top Free OCR tools, APIs, and Open Source models | Eden AI",https://www.edenai.co/post/top-free-ocr-tools-apis-and-open-source-models,False,False
+25,other,general_discussion,2,neutral,The 11 best web scraping tools for 2026,https://blog.apify.com/best-web-scraping-tools/,False,False
